@@ -1,0 +1,5 @@
+name: "video_prompt_structure"
+title: "视频提示词六段结构"
+description: "按格式声明、人物描述、环境描述、氛围情绪、色彩逻辑、时间线六段结构组织视频提示词。"
+category: "Work and knowledge"
+include_in_prompt: true
